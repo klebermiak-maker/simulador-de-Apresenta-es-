@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Slides — Simulador de Apresentações Interativas com IA",
+  "description": "Laboratório e simulador educacional para estudantes criarem apresentações de slides interativas com suporte a IA e telemetria de design em tempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
